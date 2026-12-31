@@ -1,0 +1,60 @@
+﻿co|El Tiempo|https://www.eltiempo.com/
+co|El Espectador|https://www.elespectador.com/
+co|Caracol Radio|https://caracol.com.co/
+co|Noticias Caracol|https://www.noticiascaracol.com/
+co|RCN Radio|https://www.rcnradio.com/
+co|Semana|https://www.semana.com/arc/outboundfeeds/rss/?outputType=xml
+co|Blu Radio|https://www.bluradio.com/
+co|El Colombiano|https://www.elcolombiano.com/
+co|Noticias RCN|https://www.noticiasrcn.com/
+co|El Heraldo|https://www.elheraldo.co/
+co|La República|https://www.larepublica.co/
+co|Portafolio|https://www.portafolio.co/
+co|El Universal|https://www.eluniversal.com.co/
+co|El Nuevo Siglo|https://www.elnuevosiglo.com.co/
+co|Pulzo|https://www.pulzo.com/
+co|Cambio|https://cambiocolombia.com/
+co|La Silla Vacía|https://www.lasillavacia.com/
+co|Canal 1|https://canal1.com.co/
+co|La FM|https://www.lafm.com.co/
+co|RTVC Noticias|https://www.rtvcnoticias.com/
+co|KienyKe|https://www.kienyke.com/
+co|El Diario|https://www.eldiario.com.co/
+co|Vanguardia|https://www.vanguardia.com/
+co|La Patria|https://www.lapatria.com/
+co|El Nuevo Día|https://www.elnuevodia.com.co/
+co|La Opinión|https://www.laopinion.co/
+co|El Meridiano|https://elmeridiano.co/
+co|Diario del Huila|https://diariodelhuila.com/
+co|El Informador|https://www.elinformador.com.co/
+co|Minuto30|https://www.minuto30.com/
+world|BBC Mundo|https://feeds.bbci.co.uk/mundo/rss.xml
+world|CNN en Español|https://cnnespanol.cnn.com/
+world|Al Jazeera|https://www.aljazeera.com/xml/rss/all.xml
+world|France 24|https://www.france24.com/es/rss
+world|DW|https://rss.dw.com/rdf/rss-sp-all
+world|Euronews|https://es.euronews.com/rss
+world|RTVE|https://www.rtve.es/noticias/internacional/
+world|EFE|https://efe.com/mundo/
+world|El Mundo|https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml
+world|ABC|https://www.abc.es/internacional/
+world|La Vanguardia|https://www.lavanguardia.com/internacional
+world|20 Minutos|https://www.20minutos.es/internacional/
+world|Clarín|https://www.clarin.com/mundo/
+world|La Nación|https://www.lanacion.com.ar/el-mundo/
+world|Infobae|https://www.infobae.com/america/mundo/
+world|El Comercio|https://elcomercio.pe/mundo/
+world|El Universal México|https://www.eluniversal.com.mx/mundo/
+world|Milenio|https://www.milenio.com/internacional
+world|Excélsior|https://www.excelsior.com.mx/global
+world|BioBioChile|https://www.biobiochile.cl/lista/categorias/internacional
+world|La Tercera|https://www.latercera.com/canal/mundo/
+world|El Observador|https://www.elobservador.com.uy/mundo
+world|Associated Press|https://apnews.com/hub/noticias
+world|El Diario España|https://www.eldiario.es/internacional/
+world|Público|https://www.publico.es/internacional/
+world|Europa Press|https://www.europapress.es/internacional/
+world|El Confidencial|https://www.elconfidencial.com/mundo/
+world|La Razón|https://www.larazon.es/internacional/
+world|El Español|https://www.elespanol.com/mundo/
+world|The Guardian|https://www.theguardian.com/world/rss
